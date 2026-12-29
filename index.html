@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#142542"><meta name="robots" content="noindex">
-<title>Bellbreak · Five tides to glory</title>
+<title>Bellbreak · Live batteries</title>
 <meta name="description" content="Build a wall, save the brass bell and rain cannonballs on friends. A five-tide deck-building skirmish for one to eight captains.">
 <link rel="icon" href="bell.svg"><link rel="preload" as="font" type="font/woff2" href="fonts/lilita.woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -23,13 +23,32 @@
 <header><div id="identity"></div><div class="row tools"><button data-do="audio" class="round" aria-label="Toggle sound" id="audio"></button><input id="volume" type="range" aria-label="Volume" min="0" max="100" step="1"><button data-do="guide" aria-label="How to play" class="round">?</button><button id="leave" data-do="leave" aria-label="Leave room" class="round" hidden><svg><use href="#exit"/></svg></button></div></header>
 <main>
  <section id="headline"></section>
- <section id="stage" aria-label="Island"><div id="glass"><canvas width="720" height="720" id="canvas" tabindex="-1" aria-hidden="true"></canvas><div id="splash"><img width="96" src="bell.svg" alt=""><b id="load">Hoisting the bell…</b><progress max="100"></progress></div><div id="cells" role="group" aria-label="Island grid"></div><div id="effects"></div></div><div id="cap"></div></section>
+ <section id="stage" aria-label="Island"><div id="glass"><canvas width="1280" height="1280" id="canvas" tabindex="-1" aria-hidden="true"></canvas><div id="splash"><img width="96" src="bell.svg" alt=""><b id="load">Hoisting the bell…</b><progress max="100"></progress></div></div><div id="cap"></div></section>
  <section id="controls"></section>
 </main>
-<footer><button data-do="about">BELLBREAK &nbsp; / &nbsp; PLAYTEST </button><a style="margin-right:auto;margin-left:6px;color:inherit;letter-spacing:.04em;text-transform:none" id="rev" aria-label="View this game build" target="_blank" rel="noopener noreferrer" href="https://github.com/Fritzendugan/bellbreak-play/commit/e696037b161efbb7ad1f9fdc65740ae9ed5eee3f">e696037 ↗</a><span>1–8 CAPTAINS</span></footer>
+<section id="match" hidden aria-label="Bellbreak archipelago">
+ <div id="command">
+  <div class="mark"><img src="bell.svg" alt="">Bell<span>break</span></div>
+  <div id="tide"></div><div id="cycle"></div>
+  <div id="countdown"></div><div class="stretch"></div>
+  <div id="mine"></div>
+  <button class="round" data-do="audio" aria-label="Sound" id="radio"></button>
+  <button class="round" data-do="guide" aria-label="Controls">?</button>
+  <button class="round" data-do="leave" aria-label="Exit"><svg><use href="#exit"/></svg></button>
+  <div id="timebar"></div>
+ </div>
+ <section id="arena">
+  <div id="seaFrame">
+   <canvas id="spray" tabindex="0" aria-label="Archipelago: click to build or fire. R rotates, Space focuses home, F fits the fleet."></canvas>
+   <div class="optics"><button data-do="fit" title="Fit the whole map · F">All islands</button><button data-do="zoom" title="Focus your island · Space">Home</button><button data-do="minus">−</button><button data-do="plus">+</button></div>
+  </div>
+  <aside id="helm"></aside>
+ </section>
+</section>
+<footer><button data-do="about">BELLBREAK &nbsp; / &nbsp; LIVE BATTERIES</button><a id="rev" target="_blank" rel="noopener noreferrer" href="https://github.com/Fritzendugan/bellbreak-play">ad8ea8a ↗</a><span>1–8 CAPTAINS</span></footer>
 <div id="notice" role="status" aria-live="polite"></div>
 <dialog id="modal"></dialog>
 <noscript>Please enable JavaScript to play Bellbreak.</noscript>
 <script src="purr-game.js" defer></script><script src="index.js" defer></script>
-<script>window.bellConfig={"args": [], "canvasResizePolicy": 0, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.pck": 1332884, "index.wasm": 32012415}, "focusCanvas": false, "gdextensionLibs": [], "godotPoolSize": 4};</script><script type="module" src="helm.mjs"></script>
+<script>window.bellConfig={"args": [], "canvasResizePolicy": 0, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.pck": 1339204, "index.wasm": 32012415}, "focusCanvas": false, "gdextensionLibs": [], "godotPoolSize": 4};</script><script type="module" src="helm.mjs"></script>
 </body></html>
